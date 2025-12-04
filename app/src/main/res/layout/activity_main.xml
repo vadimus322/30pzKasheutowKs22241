@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите автомобиль"
+        android:textSize="24sp"
+        android:layout_gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <!-- Машина 1 -->
+        <ImageView
+            android:id="@+id/car1"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_weight="1"
+            android:src="@drawable/car1"
+            android:contentDescription="Автомобиль 1"
+            android:padding="8dp"/>
+
+        <!-- Машина 2 -->
+        <ImageView
+            android:id="@+id/car2"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_weight="1"
+            android:src="@drawable/car2"
+            android:contentDescription="Автомобиль 2"
+            android:padding="8dp"/>
+
+        <!-- Машина 3 -->
+        <ImageView
+            android:id="@+id/car3"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_weight="1"
+            android:src="@drawable/car3"
+            android:contentDescription="Автомобиль 3"
+            android:padding="8dp"/>
+    </LinearLayout>
+
+    <!-- Нижнее меню (появляется при выборе авто) -->
+    <LinearLayout
+        android:id="@+id/bottomMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginTop="30dp"
+        android:background="#E0E0E0"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/selectedCarText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Выбрана машина: 1"
+            android:textSize="18sp"/>
+
+        <Button
+            android:id="@+id/bookButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book"
+            android:padding="10dp"/>
+    </LinearLayout>
+
+</LinearLayout>
